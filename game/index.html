@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Tumbleworks — a physics sandbox game: build beams, boxes, wheels and balls, bridge the canyon, raise a tower, and watch it all tumble.">
+<title>Tumbleworks — Physics Sandbox</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div id="brand">TUMBLEWORKS <span>physics sandbox</span></div>
+    <div id="toolbar" role="toolbar" aria-label="Build tools"></div>
+    <div id="actions">
+      <button id="btn-sim" type="button" title="Pause / resume the simulation (Space)">⏸ Pause</button>
+      <button id="btn-gravity" type="button" title="Flip gravity (G)">Gravity ↓</button>
+      <button id="btn-wind" type="button" title="Gust of wind (W)">💨 Wind</button>
+      <button id="btn-clear" type="button" title="Clear everything you built (C)">Clear</button>
+    </div>
+  </header>
+  <div id="stage">
+    <canvas id="game" width="1280" height="640" aria-label="Tumbleworks physics sandbox: build beams, boxes, wheels and balls, then watch them tumble"></canvas>
+    <aside id="panel">
+      <h2>Challenges</h2>
+      <ul id="goals"></ul>
+      <h2>Your build</h2>
+      <dl id="stats"></dl>
+      <p id="hint">Drag with the Beam tool to join two points. Wheels roll, ropes sag, overloaded beams snap red and break. Press 1–9 to switch tools.</p>
+      <div id="toast" aria-live="polite"></div>
+    </aside>
+  </div>
+  <footer id="statusbar"><span id="status">Build something, then break it.</span><span id="keys">1–9 tools · Space pause · G gravity · W wind · R reset · C clear</span></footer>
+</div>
+<p id="sr-status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
